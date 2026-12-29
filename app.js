@@ -3,6 +3,7 @@
 // ==========================================================================
 const monitorDb = {
   "2026": [
+    { pos: 49, type: "Uchwała Senatu Koronnego", title: "Uchwała Senatu Koronnego nr 7/26 w sprawie wyrażenia opinii o projekcie dekretu konstytucyjnego o zmianie Konstytucji Korony Krulestwa Multikont", date: "2026-12-29", url: "2026/MK2026poz49.pdf" },
     { pos: 48, type: "Uchwała Senatu Koronnego", title: "Uchwała Senatu Koronnego nr 6/26 w sprawie wyrażenia opinii o powołaniu Komendanta Głównego Koronnej Służby Ratowniczo-Gaśniczej", date: "2026-10-11", url: "2026/MK2026poz48.pdf" },
     { pos: 47, type: "Uchwała Senatu Koronnego", title: "Uchwała Senatu Koronnego nr 5/26 w sprawie wyrażenia opinii o powołaniu Komendanta Głównego Koronnego Korpusu Ochrony Porządku", date: "2026-10-11", url: "2026/MK2026poz47.pdf" },
     { pos: 46, type: "Zarządzenie Krula Multikont", title: "Zarządzenie Krula Multikont nr 39/26 w sprawie powołania Arcyinkwizytora do spraw wojskowych", date: "2026-10-11", url: "2026/MK2026poz46.pdf" },
