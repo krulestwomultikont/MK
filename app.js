@@ -3,6 +3,8 @@
 // ==========================================================================
 const monitorDb = {
   "2026": [
+    { pos: 51, type: "Uchwała Senatu Koronnego", title: "Uchwała Senatu Koronnego nr 9/26 w sprawie wyrażenia opinii o projekcie dekretu o Krulewskiej Radzie Arystokratów", date: "2026-12-30", url: "2026/MK2026poz51.pdf" },
+    { pos: 50, type: "Uchwała Senatu Koronnego", title: "Uchwała Senatu Koronnego nr 8/26 w sprawie wyrażenia opinii o projekcie dekretu o zmianie dekretu o prawie wyborczym i niektórych innych dekretów", date: "2026-12-30", url: "2026/MK2026poz50.pdf" },
     { pos: 49, type: "Uchwała Senatu Koronnego", title: "Uchwała Senatu Koronnego nr 7/26 w sprawie wyrażenia opinii o projekcie dekretu konstytucyjnego o zmianie Konstytucji Korony Krulestwa Multikont", date: "2026-12-29", url: "2026/MK2026poz49.pdf" },
     { pos: 48, type: "Uchwała Senatu Koronnego", title: "Uchwała Senatu Koronnego nr 6/26 w sprawie wyrażenia opinii o powołaniu Komendanta Głównego Koronnej Służby Ratowniczo-Gaśniczej", date: "2026-10-11", url: "2026/MK2026poz48.pdf" },
     { pos: 47, type: "Uchwała Senatu Koronnego", title: "Uchwała Senatu Koronnego nr 5/26 w sprawie wyrażenia opinii o powołaniu Komendanta Głównego Koronnego Korpusu Ochrony Porządku", date: "2026-10-11", url: "2026/MK2026poz47.pdf" },
