@@ -2,6 +2,9 @@
 // BAZA DANYCH MONITORA KRULEWSKIEGO
 // ==========================================================================
 const monitorDb = {
+  "2027": [
+    { pos: 1, type: "Projekt uchwały Krulewskiej Rady Wyborczej", title: "Projekt uchwały nr 1/27 Krulewskiej Rady Wyborczej w sprawie określenia okręgów jednomandatowych w wyborach do Senatu Koronnego (uwagi można zgłaszać do 11.01.2027 r.)", date: "2027-01-04", url: "2027/MK2027poz1.pdf" }
+  ],
   "2026": [
     { pos: 51, type: "Uchwała Senatu Koronnego", title: "Uchwała Senatu Koronnego nr 9/26 w sprawie wyrażenia opinii o projekcie dekretu o Krulewskiej Radzie Arystokratów", date: "2026-12-30", url: "2026/MK2026poz51.pdf" },
     { pos: 50, type: "Uchwała Senatu Koronnego", title: "Uchwała Senatu Koronnego nr 8/26 w sprawie wyrażenia opinii o projekcie dekretu o zmianie dekretu o prawie wyborczym i niektórych innych dekretów", date: "2026-12-30", url: "2026/MK2026poz50.pdf" },
@@ -81,7 +84,7 @@ const monitorDb = {
   ]
 };
 
-let currentTab = "2026";
+let currentTab = "2027";
 
 // ==========================================================================
 // RENDEROWANIE TABELI
@@ -209,5 +212,5 @@ function clearSearch() {
 // ==========================================================================
 window.addEventListener("DOMContentLoaded", () => {
   const defaultBtn = document.querySelector('.tab-button');
-  loadTab('2026', defaultBtn);
+  loadTab('2027', defaultBtn);
 });
